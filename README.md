@@ -90,6 +90,13 @@ Each project report includes the following sections:
         <td style="border:1px solid gray; text-align: center;">✓</td>
         <td style="border:1px solid gray; text-align: center;"><a href="./JLPT-iOS-App/JLPT-iOS-App.md">Link</a></td>
     </tr>
+    <tr>
+        <td style="border:1px solid gray;">Music Audio Processing</td>
+        <td style="border:1px solid gray; text-align: center;">✓</td>
+        <td style="border:1px solid gray; text-align: center;"></td>
+        <td style="border:1px solid gray; text-align: center;">✓</td>
+        <td style="border:1px solid gray; text-align: center;"><a href="./Song-Comprehension/SONG_COMPREHENSION_EXPLORATIONS.md">Link</a></td>
+    </tr>
 </table>
 
 
